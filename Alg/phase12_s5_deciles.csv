@@ -1,0 +1,11 @@
+decile,n,mean_pred,mean_true,gap_pred_minus_true,provenance
+1,864,0.5961,0.6198,-0.0237,phase12_final_run_arm_S5_calibration
+2,864,0.6619,0.6598,0.0021,phase12_final_run_arm_S5_calibration
+3,864,0.6909,0.6955,-0.0046,phase12_final_run_arm_S5_calibration
+4,864,0.7133,0.7193,-0.006,phase12_final_run_arm_S5_calibration
+5,864,0.734,0.7408,-0.0068,phase12_final_run_arm_S5_calibration
+6,864,0.7524,0.7576,-0.0052,phase12_final_run_arm_S5_calibration
+7,864,0.7694,0.7762,-0.0068,phase12_final_run_arm_S5_calibration
+8,864,0.7873,0.7942,-0.0069,phase12_final_run_arm_S5_calibration
+9,864,0.8109,0.8075,0.0034,phase12_final_run_arm_S5_calibration
+10,868,0.8575,0.8349,0.0226,phase12_final_run_arm_S5_calibration

@@ -1,0 +1,4 @@
+arm,model,test_n,test_java_share,test_R2,test_RMSE,test_accuracy,test_macro_F1,heldout_provinces,provenance
+S4_island_stratified_split,XGBoost,10677,0.3371,0.5322,0.0709,0.5358,0.4781,,phase12_final_run_arm_S4_island_stratified_and_heldout_province
+S4_island_stratified_split,LightGBM,10677,0.3371,0.5359,0.0706,0.5414,0.4787,,phase12_final_run_arm_S4_island_stratified_and_heldout_province
+S4_heldout_province_split,XGBoost,12300,,0.4387,0.0785,0.4624,0.4125,"['JAWA TIMUR', 'BALI', 'PAPUA PEGUNUNGAN', 'JAMBI', 'SULAWESI SELATAN']",phase12_final_run_arm_S4_island_stratified_and_heldout_province

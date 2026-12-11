@@ -1,0 +1,103 @@
+{
+ "rows": [
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "full",
+   "n_features": 77,
+   "xgb_test_R2": 0.4537,
+   "xgb_test_RMSE": 0.0711,
+   "xgb_test_MAE": 0.0567,
+   "lgb_test_R2": 0.4532,
+   "lgb_test_RMSE": 0.0712,
+   "lgb_test_MAE": 0.0565,
+   "xgb_test_accuracy": 0.5223,
+   "xgb_test_macro_F1": 0.4458
+  },
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "no_lonlat",
+   "n_features": 75,
+   "xgb_test_R2": 0.4412,
+   "xgb_test_RMSE": 0.0719,
+   "xgb_test_MAE": 0.0575,
+   "lgb_test_R2": 0.4354,
+   "lgb_test_RMSE": 0.0723,
+   "lgb_test_MAE": 0.0577,
+   "xgb_test_accuracy": 0.5121,
+   "xgb_test_macro_F1": 0.4542
+  },
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "lonlat_only",
+   "n_features": 2,
+   "xgb_test_R2": 0.2282,
+   "xgb_test_RMSE": 0.0845,
+   "xgb_test_MAE": 0.0682,
+   "lgb_test_R2": 0.2381,
+   "lgb_test_RMSE": 0.084,
+   "lgb_test_MAE": 0.0673,
+   "xgb_test_accuracy": 0.4277,
+   "xgb_test_macro_F1": 0.3137
+  },
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "covariates_only",
+   "n_features": 13,
+   "xgb_test_R2": 0.4479,
+   "xgb_test_RMSE": 0.0715,
+   "xgb_test_MAE": 0.0571,
+   "lgb_test_R2": 0.4413,
+   "lgb_test_RMSE": 0.0719,
+   "lgb_test_MAE": 0.0572,
+   "xgb_test_accuracy": 0.5212,
+   "xgb_test_macro_F1": 0.4225
+  },
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "embeddings_only",
+   "n_features": 64,
+   "xgb_test_R2": 0.3653,
+   "xgb_test_RMSE": 0.0767,
+   "xgb_test_MAE": 0.0613,
+   "lgb_test_R2": 0.3652,
+   "lgb_test_RMSE": 0.0767,
+   "lgb_test_MAE": 0.0615,
+   "xgb_test_accuracy": 0.492,
+   "xgb_test_macro_F1": 0.4429
+  },
+  {
+   "arm": "S2_no_coordinate_ablation",
+   "feature_set": "province_mean_control",
+   "n_features": 0,
+   "xgb_test_R2": 0.3106,
+   "xgb_test_RMSE": 0.0799,
+   "xgb_test_MAE": 0.0642,
+   "lgb_test_R2": null,
+   "lgb_test_RMSE": null,
+   "lgb_test_MAE": null
+  }
+ ],
+ "paired_bootstrap_10000_xgb": {
+  "full_minus_no_lonlat": [
+   0.012554685508183193,
+   [
+    0.004344110700926527,
+    0.020915106887985233
+   ]
+  ],
+  "full_minus_covariates_only": [
+   0.005828801026492127,
+   [
+    -0.0002037689336806147,
+    0.011948758167007292
+   ]
+  ],
+  "full_minus_province_mean": [
+   0.1431560453512774,
+   [
+    0.12616341425038657,
+    0.16002652127870806
+   ]
+  ]
+ }
+}

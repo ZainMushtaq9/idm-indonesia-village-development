@@ -1,0 +1,48 @@
+{
+ "rows": [
+  {
+   "arm": "S6_class_weighted_classifier",
+   "model": "XGBoost_unweighted",
+   "test_accuracy": 0.5223,
+   "test_macro_F1": 0.4458,
+   "recall_SANGAT TERTINGGAL": 0.1765,
+   "recall_TERTINGGAL": 0.3632,
+   "recall_BERKEMBANG": 0.6313,
+   "recall_MAJU": 0.4575,
+   "recall_MANDIRI": 0.4953
+  },
+  {
+   "arm": "S6_class_weighted_classifier",
+   "model": "XGBoost_class_weighted",
+   "test_accuracy": 0.5083,
+   "test_macro_F1": 0.4799,
+   "recall_SANGAT TERTINGGAL": 0.5098,
+   "recall_TERTINGGAL": 0.54,
+   "recall_BERKEMBANG": 0.5255,
+   "recall_MAJU": 0.4244,
+   "recall_MANDIRI": 0.577
+  },
+  {
+   "arm": "S6_class_weighted_classifier",
+   "model": "LightGBM_unweighted",
+   "test_accuracy": 0.5162,
+   "test_macro_F1": 0.4536,
+   "recall_SANGAT TERTINGGAL": 0.2549,
+   "recall_TERTINGGAL": 0.3366,
+   "recall_BERKEMBANG": 0.6136,
+   "recall_MAJU": 0.4571,
+   "recall_MANDIRI": 0.4986
+  },
+  {
+   "arm": "S6_class_weighted_classifier",
+   "model": "LightGBM_class_weighted",
+   "test_accuracy": 0.5049,
+   "test_macro_F1": 0.4728,
+   "recall_SANGAT TERTINGGAL": 0.3333,
+   "recall_TERTINGGAL": 0.5012,
+   "recall_BERKEMBANG": 0.5661,
+   "recall_MAJU": 0.3874,
+   "recall_MANDIRI": 0.5667
+  }
+ ]
+}

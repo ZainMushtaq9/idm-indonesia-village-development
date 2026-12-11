@@ -1,0 +1,151 @@
+{
+ "regression_slope": 0.8849,
+ "regression_intercept": 0.088,
+ "deciles": [
+  {
+   "decile": 1,
+   "n": 864,
+   "mean_pred": 0.5961,
+   "mean_true": 0.6198,
+   "gap_pred_minus_true": -0.0237
+  },
+  {
+   "decile": 2,
+   "n": 864,
+   "mean_pred": 0.6619,
+   "mean_true": 0.6598,
+   "gap_pred_minus_true": 0.0021
+  },
+  {
+   "decile": 3,
+   "n": 864,
+   "mean_pred": 0.6909,
+   "mean_true": 0.6955,
+   "gap_pred_minus_true": -0.0046
+  },
+  {
+   "decile": 4,
+   "n": 864,
+   "mean_pred": 0.7133,
+   "mean_true": 0.7193,
+   "gap_pred_minus_true": -0.006
+  },
+  {
+   "decile": 5,
+   "n": 864,
+   "mean_pred": 0.734,
+   "mean_true": 0.7408,
+   "gap_pred_minus_true": -0.0068
+  },
+  {
+   "decile": 6,
+   "n": 864,
+   "mean_pred": 0.7524,
+   "mean_true": 0.7576,
+   "gap_pred_minus_true": -0.0052
+  },
+  {
+   "decile": 7,
+   "n": 864,
+   "mean_pred": 0.7694,
+   "mean_true": 0.7762,
+   "gap_pred_minus_true": -0.0068
+  },
+  {
+   "decile": 8,
+   "n": 864,
+   "mean_pred": 0.7873,
+   "mean_true": 0.7942,
+   "gap_pred_minus_true": -0.0069
+  },
+  {
+   "decile": 9,
+   "n": 864,
+   "mean_pred": 0.8109,
+   "mean_true": 0.8075,
+   "gap_pred_minus_true": 0.0034
+  },
+  {
+   "decile": 10,
+   "n": 868,
+   "mean_pred": 0.8575,
+   "mean_true": 0.8349,
+   "gap_pred_minus_true": 0.0226
+  }
+ ],
+ "status_distribution": [
+  {
+   "status": "SANGAT TERTINGGAL",
+   "true_n": 51,
+   "true_share": 0.0059,
+   "pred_n": 19,
+   "pred_share": 0.0022
+  },
+  {
+   "status": "TERTINGGAL",
+   "true_n": 413,
+   "true_share": 0.0478,
+   "pred_n": 366,
+   "pred_share": 0.0423
+  },
+  {
+   "status": "BERKEMBANG",
+   "true_n": 3005,
+   "true_share": 0.3476,
+   "pred_n": 3143,
+   "pred_share": 0.3636
+  },
+  {
+   "status": "MAJU",
+   "true_n": 2752,
+   "true_share": 0.3184,
+   "pred_n": 3077,
+   "pred_share": 0.356
+  },
+  {
+   "status": "MANDIRI",
+   "true_n": 2423,
+   "true_share": 0.2803,
+   "pred_n": 2039,
+   "pred_share": 0.2359
+  }
+ ],
+ "st_recall": 0.1765,
+ "st_n": 51,
+ "st_wilson95": [
+  0.0957,
+  0.3025
+ ],
+ "mean_error_by_band": [
+  {
+   "status": "SANGAT TERTINGGAL",
+   "n": 51,
+   "mean_error_pred_minus_true": 0.0992,
+   "MAE": 0.1001
+  },
+  {
+   "status": "TERTINGGAL",
+   "n": 413,
+   "mean_error_pred_minus_true": 0.0624,
+   "MAE": 0.0725
+  },
+  {
+   "status": "BERKEMBANG",
+   "n": 3005,
+   "mean_error_pred_minus_true": 0.035,
+   "MAE": 0.0541
+  },
+  {
+   "status": "MAJU",
+   "n": 2752,
+   "mean_error_pred_minus_true": -0.0049,
+   "MAE": 0.046
+  },
+  {
+   "status": "MANDIRI",
+   "n": 2423,
+   "mean_error_pred_minus_true": -0.0619,
+   "MAE": 0.0684
+  }
+ ]
+}

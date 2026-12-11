@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "arm": "S4_island_stratified_split",
+   "model": "XGBoost",
+   "test_n": 10677,
+   "test_java_share": 0.3371,
+   "test_R2": 0.5322,
+   "test_RMSE": 0.0709,
+   "test_accuracy": 0.5358,
+   "test_macro_F1": 0.4781
+  },
+  {
+   "arm": "S4_island_stratified_split",
+   "model": "LightGBM",
+   "test_n": 10677,
+   "test_java_share": 0.3371,
+   "test_R2": 0.5359,
+   "test_RMSE": 0.0706,
+   "test_accuracy": 0.5414,
+   "test_macro_F1": 0.4787
+  },
+  {
+   "arm": "S4_heldout_province_split",
+   "model": "XGBoost",
+   "heldout_provinces": "['JAWA TIMUR', 'BALI', 'PAPUA PEGUNUNGAN', 'JAMBI', 'SULAWESI SELATAN']",
+   "test_n": 12300,
+   "test_R2": 0.4387,
+   "test_RMSE": 0.0785,
+   "test_accuracy": 0.4624,
+   "test_macro_F1": 0.4125
+  }
+ ],
+ "island_clean_heldout_xgb": {
+  "java_to_outer": {
+   "R2": -0.2739,
+   "RMSE": 0.1059,
+   "n": 6194
+  },
+  "outer_to_java": {
+   "R2": -0.3043,
+   "RMSE": 0.0831,
+   "n": 2450
+  },
+  "within_java": {
+   "R2": 0.0392,
+   "RMSE": 0.0714,
+   "n": 2450
+  },
+  "within_outer": {
+   "R2": 0.4178,
+   "RMSE": 0.0716,
+   "n": 6194
+  }
+ },
+ "headline_model_subset_R2": {
+  "java": 0.0698,
+  "outer": 0.4195
+ },
+ "notebook_transfer_as_built": {
+  "java_to_outer_R2": -0.1204,
+  "outer_to_java_R2": -0.6971
+ }
+}

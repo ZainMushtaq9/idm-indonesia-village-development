@@ -1,0 +1,16 @@
+model,status,recall,n,wilson_lo,wilson_hi,provenance
+XGBoost_unweighted,SANGAT TERTINGGAL,0.1765,51,0.0957,0.3025,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_unweighted,TERTINGGAL,0.3632,413,0.3183,0.4106,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_unweighted,BERKEMBANG,0.6313,3005,0.6139,0.6484,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_unweighted,MAJU,0.4575,2752,0.4389,0.4761,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_unweighted,MANDIRI,0.4953,2423,0.4754,0.5152,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_class_weighted,SANGAT TERTINGGAL,0.5098,51,0.3768,0.6414,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_class_weighted,TERTINGGAL,0.54,413,0.4917,0.5874,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_class_weighted,BERKEMBANG,0.5255,3005,0.5076,0.5433,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_class_weighted,MAJU,0.4244,2752,0.4061,0.443,phase12_final_run_arm_S6_class_weighted_classifier
+XGBoost_class_weighted,MANDIRI,0.577,2423,0.5572,0.5965,phase12_final_run_arm_S6_class_weighted_classifier
+LightGBM_unweighted,SANGAT TERTINGGAL,0.2549,51,0.1555,0.3887,phase12_final_run_arm_S6_class_weighted_classifier
+LightGBM_unweighted,TERTINGGAL,0.3366,413,0.2927,0.3835,phase12_final_run_arm_S6_class_weighted_classifier
+LightGBM_unweighted,BERKEMBANG,0.6136,3005,0.5961,0.6309,phase12_final_run_arm_S6_class_weighted_classifier
+LightGBM_unweighted,MAJU,0.4571,2752,0.4386,0.4758,phase12_final_run_arm_S6_class_weighted_classifier
+LightGBM_unweighted,MANDIRI,0.4986,2423,0.4787,0.5185,phase12_final_run_arm_S6_class_weighted_classifier
